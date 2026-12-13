@@ -94,6 +94,7 @@ da informação.
 | Project | Description | Technologies |
 |---|---|---|
 | **Soluoptik** | Optical management initiative focused on operational efficiency, automation, order tracking and systems integration. Currently under development. | C#, .NET, SQL Server, Apps Script |
+| [**VistaPrime E-commerce**](https://github.com/LeonardoNobody/vistaprime-ecommerce) | Academic Flask e-commerce with catalogue, cart, multi-step checkout and user area. Hardened following OWASP guidance (secure password reset, CSRF, rate limiting, secure sessions) and covered by 81 automated tests. | Python, Flask, SQLAlchemy, pytest |
 | [**Cash Conversion Cycle**](https://github.com/LeonardoNobody/C-lculo_Ciclo_de_Caixa) | Interactive financial and operational cycle calculator. | Python, Streamlit |
 
 ---
