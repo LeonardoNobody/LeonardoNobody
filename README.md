@@ -29,8 +29,8 @@ integrating technologies.
 
 - Hands-on experience in software development and automation.
 - Creator of Soluoptik, an optical management initiative.
-- Six-month international exchange programme in England.
-- Upper-intermediate English.
+- English course in London, England (2019).
+- Intermediate English (CEFR B1+).
 - Interested in Cybersecurity and Application Security.
 - Open to junior-level IT opportunities.
 
@@ -94,9 +94,6 @@ da informação.
 | Project | Description | Technologies |
 |---|---|---|
 | **Soluoptik** | Optical management initiative focused on operational efficiency, automation, order tracking and systems integration. Currently under development. | C#, .NET, SQL Server, Apps Script |
-| [**VistaPrime E-commerce**](https://github.com/LeonardoNobody/ecommerce-flask-checkout) | Academic e-commerce application with product catalogue, authentication, shopping cart and simulated checkout. | Python, Flask, SQLAlchemy |
-| [**OptikTrack Mobile**](https://github.com/LeonardoNobody/optiktrack-mobile) | Mobile web application for barcode scanning, batch receiving and automated order updates. | JavaScript, HTML, Apps Script |
-| [**Full Stack API**](https://github.com/LeonardoNobody/ApiTreinamentoFull) | Full stack learning project integrating a REST API with a React frontend. | .NET 8, React, EF Core |
 | [**Cash Conversion Cycle**](https://github.com/LeonardoNobody/C-lculo_Ciclo_de_Caixa) | Interactive financial and operational cycle calculator. | Python, Streamlit |
 
 ---
